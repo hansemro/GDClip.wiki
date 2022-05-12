@@ -19,6 +19,6 @@ git clone https://github.com/hansemro/GDClip
 cd GDClip && make prep
 ```
 
-4. Build with `make PLATFORM=windows` (parallelize build by setting `NPROC` variable)
+4. Build with `CXX=x86_64-w64-mingw32-g++ make PLATFORM=windows` (parallelize build by setting `NPROC` variable)
 
 5. Retrieve built library at `./bin/libgdclip.dll`
