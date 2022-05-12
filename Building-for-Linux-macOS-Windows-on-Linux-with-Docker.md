@@ -1,0 +1,1 @@
+See https://github.com/hansemro/GDClip-docker
