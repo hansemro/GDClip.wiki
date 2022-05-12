@@ -1,4 +1,4 @@
-## Native building with MSYS2/MinGW-w64
+## Cross-Compiling with MSYS2/MinGW-w64 on Windows
 
 1. Install MSYS2 from https://www.msys2.org/
 
