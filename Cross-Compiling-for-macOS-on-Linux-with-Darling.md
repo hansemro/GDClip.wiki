@@ -23,3 +23,7 @@ Darling [.]$ /usr/bin/installer -pkg Command\ Line\ Tools.pkg -target /
 5. Build with `make PLATFORM=osx` inside darling shell (parallelize build by setting `NPROC` variable)
 
 6. Retrieve built library at `./bin/libgdclip.dylib`
+
+## Darling shell hangs
+
+Partial solution: In a new shell, kill darling with `darling shutdown` and try again.
