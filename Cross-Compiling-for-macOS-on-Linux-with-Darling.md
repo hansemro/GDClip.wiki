@@ -19,10 +19,23 @@ Darling [.]$ /usr/bin/installer -pkg Command\ Line\ Tools.pkg -target /
 ```
 
 4. Install [brew](https://brew.sh/) and dependencies in Darling environment.
+```
+pip3 install scons
+```
 
-5. Build with `make PLATFORM=osx` inside darling shell (parallelize build by setting `NPROC` variable)
+5. Clone repo
+```
+git clone https://github.com/hansemro/GDClip
+```
 
-6. Retrieve built library at `./bin/libgdclip.dylib`
+6. Retrieve submodules
+```
+cd GDClip && make prep
+```
+
+7. Build with `make PLATFORM=osx` inside darling shell (parallelize build by setting `NPROC` variable)
+
+8. Retrieve built library at `./bin/libgdclip.dylib`
 
 ## Darling shell hangs
 
