@@ -25,7 +25,7 @@ with
 if sys.platform.startswith("linux") or sys.platform == "cygwin":
 ```
 
-7. Build with `make PLATFORM=windows` (parallelize build by setting `NPROC` variable)
+7. Build with `CXX=x86_64-w64-mingw32-g++ make PLATFORM=windows` (parallelize build by setting `NPROC` variable)
 
 8. Retrieve built library at `./bin/libgdclip.dll`
 
