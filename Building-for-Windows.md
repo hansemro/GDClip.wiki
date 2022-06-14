@@ -2,7 +2,7 @@
 
 1. Install MSYS2 from https://www.msys2.org/
 
-2. Launch "MSYS2 MSYS" from Star menu
+2. Launch "MSYS2 MSYS" from Start menu
 
 3. Run `pacman -Syu && pacman -S mingw-w64-cross-gcc scons make git` inside MSYS2 shell
 
