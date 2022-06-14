@@ -5,6 +5,8 @@ Status: Builds with MinGW-w64 cross-compiler and works in Wine/Windows.
 ```
 # Arch Linux
 sudo pacman -S mingw-w64-gcc
+# Ubuntu 21.10
+sudo apt-get install mingw-w64
 # macOS w/ brew
 brew install mingw-w64
 ```
